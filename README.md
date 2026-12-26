@@ -231,5 +231,3 @@ collected 3 items
 ```text
 3 passed in 29.64 seconds
 ```
-
-Отже, усі
